@@ -1,1 +1,8 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.gamesroadking_png.tw","sha256_cert_fingerprints":["58:39:8F:D0:FC:7F:DF:17:34:04:5A:F5:89:26:27:E8:A8:63:5F:C3:BD:F3:CE:62:EB:FA:4F:42:34:1B:73:BA"]}}]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.gamesroadking_png.twa",
+        "sha256_cert_fingerprints": ["63:70:63:F3:B8:9B:60:36:44:E3:AE:AF:CF:B7:3D:39:4B:9D:03:8B:69:06:7E:7D:38:06:7F:37:3A:8B:45:2E"]
+      }
+    }]
